@@ -1,0 +1,31 @@
+html,
+body {
+    margin: 0;
+    font-family: "Montserrat", serif;
+    font-optical-sizing: auto;
+    font-weight: normal;
+    font-style: normal;
+    font-size: 1rem;
+
+    background-color: #fff;
+    --primary-color: #41b452;
+    --primary-color-highlight: #359543;
+}
+
+a {
+    text-decoration: none;
+}
+
+.container {
+    width: 100%;
+    margin: 0 auto;
+}
+
+.container__content {
+    padding: 2rem;
+    max-width: 1600px;
+    width: 100vw;
+    margin: 0 auto;
+    flex-wrap: wrap;
+    box-sizing: border-box;
+}
